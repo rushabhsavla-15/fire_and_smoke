@@ -1,0 +1,259 @@
+allowed_classes:
+- fire
+- smoke
+categories:
+  fire:
+    group: positive
+    target_class: fire
+    prompts:
+    - a photograph of genuine flames actively burning
+    - an image of real fire with bright orange and yellow flames
+    - a close-up of burning material with flickering flames and embers
+    - a small or distant orange flame burning in an outdoor or industrial scene
+    - an active fire blaze with luminous flames
+    - a small fire or burning flame in a fireplace, torch, stove, or outdoor fire
+    - bright glowing fire flames against dark or outdoor background
+    - a small visible flame burning on an object
+  fire_burning_material:
+    group: positive
+    target_class: fire
+    prompts:
+    - a photograph of burning wood, trash, grass, or industrial material with flames
+    - an active blaze consuming objects with visible fire and heat
+    - a photograph of a bonfire, wildfire, or structure fire with flames
+    - flames erupting from a burning object or vehicle
+    - burning debris or material producing bright orange flames
+  smoke:
+    group: positive
+    target_class: smoke
+    prompts:
+    - a photograph of genuine smoke rising from a fire
+    - an image of a smoke plume billowing from burning material
+    - a photograph of real fire smoke in an industrial, outdoor, or night-time setting
+    - smoke drifting upward in front of buildings or dark background
+  dense_smoke:
+    group: positive
+    target_class: smoke
+    prompts:
+    - a photograph of dense dark black or gray smoke from a fire
+    - heavy billowing smoke rising from burning materials
+    - thick dark smoke cloud produced by a fire
+    - intense black smoke plume from an industrial fire
+  light_smoke:
+    group: positive
+    target_class: smoke
+    prompts:
+    - a photograph of light gray or white smoke rising from a fire or smoldering object
+    - thin wisps of smoke drifting from burning material or cigarette
+    - a hazy smoke plume rising from a small fire
+    - white or gray smoke illuminated at night or against dark structures
+  ppe:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of personal protective equipment worn by a worker
+    - a photograph of a worker wearing a safety helmet and reflective vest
+    - an image of an industrial worker safety kit without fire
+    - protective gear and safety equipment in a workplace
+  safety_helmet:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of a plastic construction hard hat or safety helmet
+    - a yellow, orange, or white industrial safety helmet
+    - protective headgear worn at a work site
+    - a close-up of a hard hat
+  safety_vest:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of a high-visibility orange or yellow reflective safety vest
+    - bright neon orange or yellow workwear vest with reflective strips
+    - an industrial worker wearing a hi-vis safety vest
+    - a reflective safety jacket or vest
+  safety_gloves_goggles:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of industrial safety gloves and protective goggles
+    - protective eyewear and work gloves
+    - safety glasses and heavy-duty work gloves
+    - industrial protective clothing and gear
+  fire_extinguisher:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of a red metal fire extinguisher cylinder
+    - a mounted red fire extinguisher on a wall
+    - emergency fire safety equipment and extinguisher
+    - a fire alarm box or red fire extinguisher
+  first_aid_kit:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of a first-aid kit box
+    - an emergency medical kit or safety box
+    - a plastic or metal safety kit container
+    - a wall-mounted industrial first-aid cabinet
+  metal_container:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of an industrial metal container or bin
+    - a metallic box or industrial storage bin
+    - a steel container or metal crate
+    - a painted metal container in a warehouse or yard
+  shipping_container:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of a large corrugated metal shipping container
+    - intermodal cargo containers stacked outdoors
+    - a red, orange, or blue freight shipping container
+    - cargo container at an industrial yard or port
+  storage_tank_drum:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of an industrial storage tank or metal drum
+    - a cylindrical steel barrel or chemical drum
+    - a large metal storage silo or tank
+    - painted industrial barrels and drums
+  canister_cylinder:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of a metal can or pressurized gas cylinder
+    - an industrial canister or compressed gas tank
+    - a cylindrical metal canister or bottle
+    - a propane tank or gas cylinder
+  clouds:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of natural white or gray clouds in the blue sky
+    - an image of a cloudy sky with cumulus cloud formations
+    - fluffy natural clouds high in the sky above the horizon
+    - overcast sky with natural clouds and no fire
+  steam:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of clean white industrial steam emerging from a pipe or cooling
+      tower
+    - water vapour rising cleanly into the air from factory equipment
+    - a white steam plume released from an industrial vent or boiler
+    - clean white steam from a power plant without fire or burning
+  fog_mist:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of natural morning fog or mist over a landscape or trees
+    - natural atmospheric fog reducing visibility outdoors without any fire
+    - misty air over hills, water, or empty roads
+    - low-lying natural fog with no smoke plume or burning
+  dust:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of dry dirt dust kicked up at a construction site or road
+    - a cloud of brown dirt or sand dust
+    - airborne industrial dust or powder in a warehouse
+    - dust from excavation or vehicles without fire
+  exhaust:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of vehicle exhaust fumes from a tailpipe
+    - normal factory chimney emission or exhaust vapour
+    - exhaust gas from a truck or diesel engine
+    - industrial smokestack releasing white vapour
+  light_glare_reflection:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of an electric lamp, floodlight, or street light without fire
+    - specular light reflection or glare on glass, water, or shiny metal
+    - headlight or artificial LED light lens flare at night
+    - camera lens flare from a bright electric light bulb
+  sunlight_sunset:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of warm orange sunlight or a sunset sky without fire
+    - golden hour sunbeams illuminating clouds or a wall
+    - bright sun disk in the sky
+    - orange sunset reflection on buildings or water
+  red_orange_object:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of a solid matte red or orange painted object, sign, or tarp without
+      flames
+    - an orange plastic traffic cone, barrier, or painted metal surface
+    - red or orange clothing, flag, or banner with no fire
+    - a solid colored red or orange industrial object without burning
+  shadows_dark_structure:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of a solid dark metallic roof, wall, or silhouette without smoke
+    - dark gray asphalt, concrete, or shaded wall with no smoke or fire
+    - low-light dark interior or shadow without any smoke plume
+    - dark building facade at night with no smoke
+  industrial_machinery:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of heavy industrial machinery or factory equipment
+    - pipes, valves, motors, and metal equipment in a plant
+    - construction machinery, crane, or excavator
+    - a warehouse interior with racks and machinery
+  vehicle:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of a car, truck, van, or heavy vehicle
+    - headlights or taillights of a vehicle on a road
+    - a parked or moving truck on a road
+    - an industrial forklift or utility vehicle
+  building_structure:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of a building, roof, wall, or industrial facility
+    - exterior of a warehouse or factory building
+    - metal roofing sheets, scaffolding, or bridge structure
+    - an indoor room, ceiling, or hallway
+  trees_vegetation:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of green trees, bushes, forest, or autumn foliage
+    - dry grass, leaves, or vegetation outdoors without fire
+    - tree branches against the sky
+    - natural landscape with plants and trees
+  water:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of water, river, lake, ocean, or wet pavement
+    - splashing water or water spray
+    - reflections on a water surface
+    - rain puddles on the ground
+  welding_sparks:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of bright metal welding or grinding sparks in a workshop
+    - sparks flying from an angle grinder or arc welder
+    - an industrial worker welding steel with an electric arc flash
+    - linear trails of hot metal sparks from cutting or grinding
+  ordinary_object:
+    group: negative
+    target_class: background
+    prompts:
+    - a photograph of an ordinary household or office object without fire
+    - furniture, cardboard boxes, hand tools, or domestic appliances
+    - a clean indoor floor, plain painted wall, or empty sidewalk
+    - an everyday manufactured object in normal lighting without fire or smoke

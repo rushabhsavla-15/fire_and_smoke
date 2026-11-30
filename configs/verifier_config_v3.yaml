@@ -1,0 +1,40 @@
+detector:
+  weights_path: weights/fire_smoke_r3_e6_final.pt
+  expected_sha256: 49dc0464d99a6c250cf3c3e305d4149c3d4ce3ee354d9d7a5ae1cb8c53a22183
+  strict_checksum: true
+  device: auto
+  precision: fp16
+  imgsz: 768
+  conf_threshold: 0.25
+  iou_threshold: 0.6
+  max_det: 300
+  class_names:
+    0: fire
+    1: smoke
+verifier:
+  enabled: true
+  model_id: google/siglip2-base-patch16-224
+  device: auto
+  precision: fp16
+  batch_size: 32
+  categories_config: configs/semantic_categories_v3.yaml
+crop:
+  expansion_factor: 1.0
+  two_view_enabled: true
+  two_view_context_factor: 1.5
+  two_view_weight_tight: 0.8
+  min_crop_size_px: 16
+  preserve_aspect_ratio: false
+decision:
+  aggregation: top2_mean
+  score_mode: logit
+  fire_threshold: -7.2334
+  smoke_threshold: -6.0982
+  min_margin: -3.9602
+  unknown_max_score: -8.5032
+  require_detector_class_match: true
+inference:
+  save_rejected_crops: true
+  save_visualizations: true
+  save_json: true
+  save_csv: true

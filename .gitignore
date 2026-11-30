@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+weights/
+results/
+test/
+val/
+*.mp4
+*.avi
+*.mov
+*.pt
+*.safetensors
+.DS_Store
